@@ -1,4 +1,4 @@
-var C="fp-d17aa7f35fba",F=["./", "manifest.webmanifest", "icon-192.png", "latin.woff2", "deva.woff2"];
+var C="fp-f0ca340b87f6",F=["./", "manifest.webmanifest", "icon-192.png", "latin.woff2", "deva.woff2"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(F.map(function(u){return new Request(u,{cache:"reload"})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n.indexOf("fp-")===0&&n!==C}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});
 /* The page: from the internet if it answers within 4 seconds, else from this phone. Never a wifi login page. */
