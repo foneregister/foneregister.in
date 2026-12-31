@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "in.foneregister.app",
+   "sha256_cert_fingerprints": [
+    "52:BE:4F:C2:21:CD:19:C4:AD:97:60:2C:EC:9B:68:19:5B:27:0F:2D:5F:68:FC:6F:C0:67:85:FD:E4:25:01:32"
+   ]
+  }
+ }
+]
